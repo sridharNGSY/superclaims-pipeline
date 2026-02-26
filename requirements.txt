@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+openai
+langgraph
+langchain
+pydantic
+python-dotenv
